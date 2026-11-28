@@ -42,8 +42,12 @@ same bytes, and the whole set of 8 fits the 60 second wall.
 ## Practice score
 
 On the kit's practice set (8 screenshots, scored against the scale
-compressor): **722,148 of 1,000,000** — above the house baseline
+compressor): **718,765 of 1,000,000** — above the house baseline
 (fixed-Paeth, about 420,000) and above the scale itself (666,667).
-Per instance: i001 718.4, i002 730.7, i003 705.8, i004 723.5,
-i005 763.4, i006 705.8, i007 701.9, i008 727.8. All 8 answered, and two
-runs produce byte-identical output.
+Per instance: i001 718.4, i002 723.2, i003 705.9, i004 724.2,
+i005 745.3, i006 705.4, i007 701.9, i008 725.9. All 8 answered, and two
+runs produce byte-identical output. The matcher stops its chain walk
+at a 128-byte match (goodLen 128): the 258 variant scored slightly
+higher (722,148) but took 46 s locally and timed out on the grader's
+1 CPU / 60 s wall; this version runs in about 35 s locally and passes
+grade-local.
